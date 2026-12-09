@@ -1,5 +1,3 @@
-Account for Web Document Preparation Support
-
 ## My Side Project
 
 | Repositorie | Description | 
