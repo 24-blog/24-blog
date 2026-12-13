@@ -1,10 +1,5 @@
-## My Side Project
+<a href="https://24-blog.github.io/pages/"><img alt="" src="https://img.shields.io/badge/All Works-%231565C0.svg?&style=for-the-badge&logo=Github&logoColor=white"/></a>
 
-| Repositorie | Description | 
-| :--- | :--- | 
-| [24-blog Pages](https://github.com/24-blog/pages) | All Works | 
-| [24-blog Pens](https://github.com/24-blog/codepen-archive) | moving.. (CodePen) | 
-| [24-blog Gist](https://gist.github.com/24-blog) | Working notes |
+<a href="https://gist.github.com/24-blog"><img alt="" src="https://img.shields.io/badge/gist-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white"/></a>
 
-
-<a href="https://24-blog.github.io/pages/"><img alt="My Projects" src="https://img.shields.io/badge/All Works-%231565C0.svg?&style=for-the-badge&logo=Github&logoColor=white"/></a>
+<a href="https://codepen.io/24blog/pens/public"><img alt="" src="https://img.shields.io/badge/codepen-%234515C0.svg?&style=for-the-badge&logo=Github&logoColor=white"/></a>
